@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Let's Tacobout It</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Fuzzy+Bubbles:wght@400;700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="header">
+      <img
+        src="logo.png"
+        alt="Let's Tacobout It Logo"
+        width="600"
+        height="260"
+      />
+      <nav>
+        <a href="index.html" class="home-link">Home</a>
+        <a href="tacos.html" class="tacos-link">Tacos</a>
+        <a href="otherstuff.html" class="other-stuff"
+          >Other<br />
+          stuff</a
+        >
+      </nav>
+    </div>
+
+    <div class="content">
+      <div class="entries">
+        <div class="row">
+            <img src="taco-pics/illegal.png" alt="" />
+        </div>
+
+        <ul>
+          <a href="illegal.html">Illegal Taqueria</a>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
+            incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud 
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure 
+            dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit 
+            anim id est laborum.
+          </p>
+        </ul>
+      </div>
+
+      <div class="entries">
+        <div class="row">
+            <img src="taco-pics/nenes.jpg" alt="" />
+        </div>
+
+        <ul>
+          <a href="wip.html">Nenes</a>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
+            incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud 
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure 
+            dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit 
+            anim id est laborum.
+          </p>
+        </ul>
+
+      </div>
+
+      <div class="entries">
+        <div class="row">
+            <img src="taco-pics/las-chilangas.png" alt="" />
+        </div>
+
+        <ul>
+          <a href="wip.html">Las Chilangas</a>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
+            incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud 
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure 
+            dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit 
+            anim id est laborum.
+          </p>
+        </ul>
+
+      </div>
+
+      <div class="entries">
+        <div class="row">
+            <img src="taco-pics/mariscos.png" alt="" />
+        </div>
+
+        <ul>
+          <a href="wip.html">Mariscos El Submarinos</a>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
+            incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud 
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure 
+            dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit 
+            anim id est laborum.
+          </p>
+        </ul>
+
+      </div>
+
+    </div>
+  </body>
+
+  <style>
+    .entries{
+        display: flex;
+        flex-direction: row-reverse;
+    }
+
+    .entries:nth-of-type(even) {
+        flex-direction: row;
+    }
+
+    .entries p{
+        color: #77272F;
+        font-family: 'TacoFont', sans-serif;
+        font-size: 32px;
+        padding-inline: 30px;
+    }
+
+    .entries a{
+      color: #77272f;
+      font-family: "TacoFont", sans-serif;
+      font-size: 72px;
+      line-height: 30px;
+    }
+
+    .entries ul{
+        padding-block: 30px;
+    }
+
+    .row img{
+        width: 500px;
+        height: 500px;
+        object-fit: cover;
+    }
+
+
+    nav {
+      display: flex;
+      gap: 70px;
+    }
+
+    .content{
+        margin: 80px;
+    }
+
+    .header {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      margin-right: 100px;
+    }
+
+    .header nav a {
+      font-family: "TacoFont", sans-serif;
+      font-size: 60px;
+    }
+
+    .home-link {
+      color: #085e9d;
+      text-decoration: none; 
+    }
+
+    .tacos-link {
+      color: #cc3845;
+      text-decoration: underline;
+    }
+
+    .other-stuff {
+      color: #2da43e;
+      text-decoration: none;
+    }
+
+    h1 {
+      color: #77272f;
+      font-family: "TacoFont", sans-serif;
+      font-size: 128px;
+      line-height: 30px;
+    }
+
+    body {
+      background-color: #f5efeb;
+    }
+
+    @font-face {
+      font-family: "TacoFont";
+      src: url("fonts/Petit\ Cochon.otf") format("opentype");
+    }
+  </style>
+</html>
